@@ -59,7 +59,16 @@
 
 
 #### 🚦 규칙 봐방
-- [Team Rule](https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule)
+
+<div markdown="1">       
+<ul>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></li>
+<br/>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></li>
+</ul> 
+</div>
+
+- 
 - [Coding Convention](...)
 - [PR Convention](...)
 - [Commit Convention](...)
