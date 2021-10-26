@@ -63,10 +63,10 @@
 <div markdown="1">       
 <div>
 <ul>
-<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></h4></li>
-<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Coding Convention</a></h4></li>
-<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">PR Convention</a></h4></li>
-<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Commit Convention</a></h4></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Coding Convention</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">PR Convention</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Commit Convention</a></li>
 </ul> 
 </div>
 
