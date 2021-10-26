@@ -1,4 +1,4 @@
-[🏠 우리집](...)
+[🏠 우리집](https://github.com/boostcampwm-2021/web28-NaBaaang/wiki)
 
 #### 🗂️ 회의 읽어봥
 
