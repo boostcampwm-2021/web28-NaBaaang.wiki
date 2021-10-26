@@ -3,7 +3,7 @@
 #### 🗂️ 회의 읽어봥
 
 <details>
-<summary>Daily Scrum</summary>
+<summary>🏈 Daily Scrum</summary>
 <div markdown="1">       
 <ul>
 <li>foo</li>
@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>Team Meeting</summary>
+<summary>☕ Team Meeting</summary>
 <div markdown="1">    
 <ul>
 <li>foo</li>
@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary>Sprint Planning Meeting</summary>
+<summary>🏃‍♂️ Sprint Planning Meeting</summary>
 <div markdown="1">       
 <ul>
 <li>foo</li>
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary>Peer Session</summary>
+<summary>👻 Peer Session</summary>
 <div markdown="1">       
 <ul>
 <li>foo</li>
@@ -39,7 +39,7 @@
 </details>
 
 <details>
-<summary>Mentor Meeting</summary>
+<summary>👨‍🏫 Mentor Meeting</summary>
 <div markdown="1">       
 <ul>
 <li>foo</li>
@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary>Team Review</summary>
+<summary>☁️ Team Review</summary>
 <div markdown="1">       
 <ul>
 <li>foo</li>
