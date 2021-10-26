@@ -61,16 +61,13 @@
 #### 🚦 규칙 봐방
 
 <div markdown="1">       
+<div>
 <ul>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></li>
-<br/>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></li>
+<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></h4></li>
+<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Coding Convention</a></h4></li>
+<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">PR Convention</a></h4></li>
+<li><h4><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Commit Convention</a></h4></li>
 </ul> 
 </div>
-
-- 
-- [Coding Convention](...)
-- [PR Convention](...)
-- [Commit Convention](...)
 
 
