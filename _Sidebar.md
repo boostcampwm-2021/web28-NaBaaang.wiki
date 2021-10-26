@@ -6,7 +6,7 @@
 <summary>🏈 Daily Scrum</summary>
 <div markdown="1">       
 <ul>
-<li>foo</li>
+<li href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-26-SCRUM">2021-10-26</li>
 </ul> 
 </div>
 </details>
