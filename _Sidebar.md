@@ -59,7 +59,7 @@
 
 
 #### 🚦 규칙 봐방
-- [Ground Rule](...)
+- [Team Rule](https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule)
 - [Coding Convention](...)
 - [PR Convention](...)
 - [Commit Convention](...)
