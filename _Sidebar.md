@@ -7,6 +7,7 @@
 <div markdown="1">       
 <ul>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-26-SCRUM">2021-10-26</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-27-SCRUM">2021-10-27</a></li>
 </ul> 
 </div>
 </details>
