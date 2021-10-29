@@ -67,7 +67,7 @@
 <div>
 <ul>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Team Rule</a></li>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Coding Convention</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Conding-Convention">Coding Convention</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">PR Convention</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/Team-Rule">Commit Convention</a></li>
 </ul> 
