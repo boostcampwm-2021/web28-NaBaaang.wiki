@@ -46,7 +46,7 @@
 <summary>👨‍🏫 Mentor Meeting</summary>
 <div markdown="1">       
 <ul>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-27_Mentor_Meeting">2021-10-27_Mentor_Meeting</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-27-Mentor-Meeting">2021-10-27-Mentor-Meeting</li>
 </ul> 
 </div>
 </details>
