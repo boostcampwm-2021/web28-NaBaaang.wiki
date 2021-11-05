@@ -60,7 +60,8 @@
 <summary>☁️ Team Review</summary>
 <div markdown="1">       
 <ul>
-<li><li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-29-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차 팀 회고록</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-10-29-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차 팀 회고록</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-05-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차 팀 회고록</li>
 </ul> 
 </div>
 </details>
