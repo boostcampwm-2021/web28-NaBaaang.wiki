@@ -35,11 +35,13 @@
 </div>
 </details>
 
+
 <details>
 <summary>👻 Peer Session</summary>
 <div markdown="1">       
 <ul>
-<li>foo</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98
+">2주차 피어세션</a></li>
 </ul> 
 </div>
 </details>
