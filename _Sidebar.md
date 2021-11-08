@@ -70,6 +70,15 @@
 </details>
 
 
+<details>
+<summary>🔥 Study Log</summary>
+<div markdown="1">       
+<ul>
+<li><a href="">test</li>
+</ul> 
+</div>
+</details>
+
 
 #### 🚦 규칙 봐방
 
