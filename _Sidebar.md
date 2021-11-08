@@ -77,7 +77,7 @@
 <div markdown="1">       
 <ul>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/SWR_%EC%9E%AC%EC%9A%B1">SWR_재욱</li>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/UNIT-TEST_%ED%98%B8%EC%A4%80"UNIT-TEST_호준</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/UNIT-TEST_%ED%98%B8%EC%A4%80">UNIT-TEST_호준</li>
 </ul> 
 </div>
 </details>
