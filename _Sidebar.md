@@ -74,7 +74,7 @@
 <summary>🔥 Study Log</summary>
 <div markdown="1">       
 <ul>
-<li><a href="">test</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/SWR_%EC%9E%AC%EC%9A%B1">SWR_재욱</li>
 </ul> 
 </div>
 </details>
