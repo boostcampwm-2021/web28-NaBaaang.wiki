@@ -31,10 +31,10 @@
 <summary>🏃‍♂️ Sprint Planning Meeting</summary>
 <div markdown="1">       
 <ul>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">2주차 스프린트 회의</a>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8
-">3주차 스프린트 회의</a></li></li>
-<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-15-SPRINT">4주차 스프린트 회의</a></li></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">2주차 스프린트 회의</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">3주차 스프린트 회의</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-15-SPRINT">4주차 스프린트 회의</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-22-SPRINT">5주차 스프린트 회의</a></li>
 </ul> 
 </div>
 </details>
