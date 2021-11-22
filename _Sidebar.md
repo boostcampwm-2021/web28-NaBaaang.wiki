@@ -48,6 +48,8 @@
 ">2주차 피어세션</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98
 ">3주차 피어세션</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98
+">4주차 피어세션</a></li>
 </ul> 
 </div>
 </details>
