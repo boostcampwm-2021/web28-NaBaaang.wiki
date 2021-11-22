@@ -60,6 +60,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-01-%EB%A9%98%ED%86%A0%EB%A7%81">2021-11-01-Mentor-Meeting</li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2011-11-08-Mentor-Meeting">2021-11-08-Mentor-Meeting</li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-15-Mentor--Meeting">2021-11-15-Mentor-Meeting</li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-22-Mentor-Meeting">2021-11-22-Mentor-Meeting</li>
 </ul> 
 </div>
 </details>
