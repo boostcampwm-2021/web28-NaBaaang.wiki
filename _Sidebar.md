@@ -78,9 +78,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-05-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차 팀 회고록</li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-12-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차 팀 회고록</li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-19-%ED%8C%80-%ED%9A%8C%EA%B3%A0">4주차 팀 회고록</li>
-
-
-
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-26-%ED%8C%80-%ED%9A%8C%EA%B3%A0">5주차 팀 회고록</li>
 </ul> 
 </div>
 </details>
