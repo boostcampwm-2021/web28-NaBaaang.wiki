@@ -29,6 +29,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-29-SCRUM">2021-11-29</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-11-30">2021-11-30</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-12-01-SCRUM">2021-12-01</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web28-NaBaaang/wiki/2021-12-02-SCRUM">2021-12-02</a></li>
 </ul> 
 </div>
 </details>
